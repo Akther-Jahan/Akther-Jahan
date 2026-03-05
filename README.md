@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi 👋 I'm Akther Jahan
 
-<!--
-**Akther-Jahan/Akther-Jahan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student  
+🤖 Learning AI / Machine Learning  
+💻 Programming: Python, C++, Java  
+📊 Interested in Data Science & AI
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### RideLink DBMS Project
+Database system for ride sharing app  
+Tech: PostgreSQL, ERD, Power BI
+
+### Student Course Management System Project
+Course planning for a student in Java OOP & JavaFX
+
+---
+
+## 🛠 Skills
+- Python
+- Java
+- JavaFX
+- C++
+- PostgreSQL
+- Power BI
+
+---
+
+## 📫 Contact
+Email: aktherjahanmim@gmail.com  
+LinkedIn: https://www.linkedin.com/in/akther-jahan-mim-426918294/
